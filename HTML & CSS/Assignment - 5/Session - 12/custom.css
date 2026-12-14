@@ -1,0 +1,38 @@
+
+.btn.btn-primary {
+    background-color: #243B53;
+    border-color: #243B53;
+}
+
+.btn.btn-primary:hover {
+    background-color: #162A40;
+    border-color: #162A40;
+}
+
+.card {
+    border: 2px solid #243B53;
+}
+
+.navbar .navbar-brand {
+    font-family: Georgia, serif;
+}
+
+.navbar .nav-link.active {
+    color: #FFD166;
+    border-bottom: 3px solid #FFD166;
+}
+
+.site-footer {
+    background-color: #243B53;
+    color: white;
+}
+
+.carousel-item img {
+    max-height: 400px;
+    object-fit: cover;
+}
+
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}

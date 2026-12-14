@@ -1,0 +1,256 @@
+
+:root {
+    --primary: #2B2D42;
+    --secondary: rgb(239, 71, 111);
+    --accent: gold;
+    --highlight: lightyellow;
+    --background: #EDF2F4;
+}
+
+body {
+    font-family: Arial, Helvetica, Verdana, sans-serif;
+    background-color: var(--background);
+    color: var(--primary);
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+h1 {
+    color: var(--accent);
+}
+
+h2 {
+    color: var(--secondary);
+}
+
+h1, h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+main {
+    padding: 20px;
+}
+
+article {
+    background-color: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+.highlight {
+    background-color: var(--highlight);
+    padding: 12px;
+    border-left: 4px solid var(--accent);
+}
+
+#contact {
+    border: 2px solid var(--secondary);
+}
+
+.pass {
+    display: inline-block;
+    box-sizing: border-box;
+    width: 220px;
+    padding: 16px;
+    border: 2px solid var(--primary);
+    margin: 12px;
+    border-radius: 8px;
+    background-color: var(--highlight);
+    vertical-align: top;
+}
+
+footer p {
+    color: gold;
+    font-weight: bold;
+    padding: 10px;
+    margin: 0;
+}
+
+footer {
+    background-color: var(--primary);
+    text-align: center;
+    padding: 15px;
+}
+
+main {
+    min-height: 1500px;
+}
+
+.register-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--secondary);
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.register-btn:hover {
+    background-color: var(--primary);
+}
+
+
+.popular-card {
+    position: relative;
+}
+
+.popular-badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: var(--secondary);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.passes {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.pass {
+    box-sizing: border-box;
+    width: 220px;
+    padding: 16px;
+    border: 2px solid var(--primary);
+    margin: 12px 0;
+    border-radius: 8px;
+    background-color: var(--highlight);
+}
+
+.popular-card {
+    position: relative;
+}
+
+.popular-badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: var(--secondary);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.schedule {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+}
+
+.slot {
+    flex: 1;
+    padding: 16px;
+    background-color: var(--highlight);
+    border: 2px solid var(--primary);
+    border-radius: 8px;
+}
+
+.first-slot {
+    flex: 2;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 100px);
+    gap: 10px;
+}
+
+.tile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    border-radius: 8px;
+}
+
+.tile:nth-child(1) {
+    background-color: var(--primary);
+}
+
+.tile:nth-child(2) {
+    background-color: var(--secondary);
+}
+
+.tile:nth-child(3) {
+    background-color: var(--accent);
+}
+
+.tile:nth-child(4) {
+    background-color: var(--highlight);
+    color: var(--primary);
+}
+
+.tile:nth-child(5) {
+    background-color: var(--background);
+    color: var(--primary);
+}
+
+.tile:nth-child(6) {
+    background-color: var(--primary);
+}
+
+.tile:nth-child(7) {
+    background-color: var(--secondary);
+}
+
+.tile:nth-child(8) {
+    background-color: var(--accent);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--primary);
+    color: white;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    gap: 16px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--accent);
+}

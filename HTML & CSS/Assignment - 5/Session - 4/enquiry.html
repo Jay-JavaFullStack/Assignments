@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enquiry - Sunrise Maths Tuition Classes</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Sunrise Maths Tuition Classes</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="enquiry.html">Enquiry</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <article>
+            <h2>Enquiry Form</h2>
+
+            <form method="get">
+                <p>
+                    <label for="student-name">Student Name:</label>
+                    <input type="text" id="student-name" name="student_name" required minlength="3"
+                        title="Enter at least 3 characters">
+                </p>
+
+                <p>
+                    <label for="parent-email">Parent Email:</label>
+                    <input type="email" id="parent-email" name="parent_email" required>
+                </p>
+
+                <p>
+                    <label for="parent-phone">Parent Phone:</label>
+                    <input type="tel" id="parent-phone" name="parent_phone" required pattern="[0-9]{10}"
+                        title="Enter exactly 10 digits (numbers only)">
+                </p>
+
+                <p>
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age" required min="5" max="18"
+                        title="Age must be between 5 and 18">
+                </p>
+
+                <p>
+                    <label for="subject">Subject:</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Choose a subject</option>
+                        <option value="Mathematics">Mathematics</option>
+                        <option value="Science">Science</option>
+                        <option value="English">English</option>
+                        <option value="Gujarati">Gujarati</option>
+                        <option value="Social Science">Social Science</option>
+                    </select>
+                </p>
+
+                <p>
+                    Mode:
+                    <input type="radio" id="mode-online" name="mode" value="Online">
+                    <label for="mode-online">Online</label>
+                    <input type="radio" id="mode-offline" name="mode" value="Offline">
+                    <label for="mode-offline">Offline</label>
+                </p>
+
+                <p>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="4" cols="40"></textarea>
+                </p>
+
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </form>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sunrise Maths Tution Classes</p>
+    </footer>
+</body>
+
+</html>

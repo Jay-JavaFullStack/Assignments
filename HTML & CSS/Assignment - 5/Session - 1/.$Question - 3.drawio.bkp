@@ -1,0 +1,67 @@
+<mxfile host="Electron">
+  <diagram name="Browser Flow" id="bf1">
+    <mxGraphModel dx="1122" dy="814" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" parent="1" style="text;html=1;fontSize=18;fontStyle=1;align=left;" value="How a browser turns an address into a painted page" vertex="1">
+          <mxGeometry height="30" width="700" x="40" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="dns" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" value="DNS Server&lt;br&gt;&lt;i&gt;finds the IP of example.com&lt;/i&gt;" vertex="1">
+          <mxGeometry height="120" width="160" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="br" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Browser&lt;br&gt;&lt;i&gt;address bar + network&lt;/i&gt;" vertex="1">
+          <mxGeometry height="120" width="160" x="420" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ws" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;" value="Web Server&lt;br&gt;&lt;i&gt;example.com&lt;/i&gt;" vertex="1">
+          <mxGeometry height="120" width="160" x="800" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="html" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" value="HTML Parser&lt;br&gt;&lt;i&gt;builds the DOM&lt;/i&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="240" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="css" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" value="CSS Parser&lt;br&gt;&lt;i&gt;builds the CSSOM&lt;/i&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="600" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="rt" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;" value="Render Tree&lt;br&gt;&lt;i&gt;DOM + CSSOM&lt;/i&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="420" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="sc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;" value="Screen&lt;br&gt;&lt;i&gt;painted page&lt;/i&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="800" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="br" style="endArrow=classic;html=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;fontStyle=1;exitX=0;exitY=0.35;exitDx=0;exitDy=0;entryX=1;entryY=0.35;entryDx=0;entryDy=0;" target="dns" value="1. Domain name (example.com)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="dns" style="endArrow=classic;html=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;fontStyle=1;exitX=1;exitY=0.65;exitDx=0;exitDy=0;entryX=0;entryY=0.65;entryDx=0;entryDy=0;" target="br" value="2. IP address">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="br" style="endArrow=classic;html=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;fontStyle=1;exitX=1;exitY=0.2;exitDx=0;exitDy=0;entryX=0;entryY=0.2;entryDx=0;entryDy=0;" target="ws" value="3. HTTP request (GET /)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="ws" style="endArrow=classic;html=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;fontStyle=1;exitX=0;exitY=0.4;exitDx=0;exitDy=0;entryX=1;entryY=0.4;entryDx=0;entryDy=0;" target="br" value="4. HTML file">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="br" style="endArrow=classic;html=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;fontStyle=1;exitX=1;exitY=0.6;exitDx=0;exitDy=0;entryX=0;entryY=0.6;entryDx=0;entryDy=0;" target="ws" value="6. Request for CSS file (from link tag)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="ws" style="endArrow=classic;html=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;fontStyle=1;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" target="br" value="7. CSS file">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="br" style="endArrow=classic;html=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;fontStyle=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="html" value="5. HTML text">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="br" style="endArrow=classic;html=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;fontStyle=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="css" value="8. CSS text">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="html" style="endArrow=classic;html=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;fontStyle=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="rt" value="9. DOM tree">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="css" style="endArrow=classic;html=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;fontStyle=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="rt" value="10. CSSOM (style rules)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="rt" style="endArrow=classic;html=1;strokeWidth=2;labelBackgroundColor=#ffffff;fontSize=11;fontStyle=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="sc" value="11. Layout + paint instructions">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

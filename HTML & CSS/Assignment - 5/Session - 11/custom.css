@@ -1,0 +1,23 @@
+
+.btn.btn-primary {
+    background-color: #243B53;
+    border-color: #243B53;
+}
+
+.btn.btn-primary:hover {
+    background-color: #162A40;
+    border-color: #162A40;
+}
+
+.card {
+    border: 2px solid #243B53;
+}
+
+.navbar .navbar-brand {
+    font-family: Georgia, serif;
+}
+
+.site-footer {
+    background-color: #243B53;
+    color: white;
+}

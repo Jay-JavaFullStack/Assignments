@@ -1,0 +1,24 @@
+2.)<p>Create a text file named 'dom_tree.txt' that writes the DOM tree of example.com as indented tag names, starting at html and including head, body and every tag inside them, with two spaces for each level of nesting. Hint: In the Elements panel, click the small triangle beside an element to expand it and see its children. Constraint: Write each tag once for every time it appears on the page.</p>
+
+=>
+
+html
+  head
+    meta
+    link
+    meta
+    title
+    style
+  body
+    style
+    svg
+      path
+      g
+    p
+    p
+    p
+    p
+    p
+    p
+    a
+    script
